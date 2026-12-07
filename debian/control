@@ -1,0 +1,15 @@
+Source: osmo-banc-ofono
+Section: net
+Priority: optional
+Maintainer: bbaranoff <bastienbaranoff@hotmail.fr>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.6.2
+Homepage: https://github.com/bbaranoff/ofono
+Rules-Requires-Root: no
+
+Package: osmo-banc-ofono
+Architecture: all
+Depends: ${misc:Depends}, bash, python3
+Description: GSM bench module ofono: the bench modem as seen by oFono / RIL: calls and SMS from the command line, modem of the pmOS VM
+ A logical module of the GSM bench, taken out of osmo-operator. Its files are
+ installed as they are into /opt/GSM/ofono.
